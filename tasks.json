@@ -1,0 +1,135 @@
+{
+  "meta": {
+    "title": "TRAINER-TITEL",
+    "version": "2.0-phase6",
+    "description": "Template-Beschreibung: Was lernen die Schülerinnen und Schüler in diesem Trainer?",
+    "qrTarget": "https://deine-github-pages-url.github.io/trainer-name",
+    "taskModelVersion": "3.0",
+    "phase": "6",
+    "subject": "Fach",
+    "grade": "Klasse / Jahrgangsstufe",
+    "author": "Lehrkraft",
+    "school": "Campus Hannah Höch"
+  },
+  "stages": [
+    {
+      "id": "etappe-0",
+      "title": "Etappe 1 – Titel der ersten Etappe",
+      "badge": "⭐ Abzeichen-Name",
+      "goal": "Was sollen Lernende am Ende dieser Etappe können?",
+      "hint": "Tipp, der im Seitenmenü angezeigt wird, wenn Lernende an dieser Etappe arbeiten.",
+      "unlockScore": 2,
+      "competency": "Kernkompetenz dieser Etappe",
+      "tasks": [
+        {
+          "id": "e0-z1",
+          "type": "choice",
+          "prompt": "Das ist die Aufgabenstellung: Wähle die richtige Antwort aus.",
+          "claim": "Optionaler Behauptungstext, der unterhalb der Aufgabenstellung angezeigt wird.",
+          "options": [
+            "Antwort A (die richtige)",
+            "Antwort B (falsch)",
+            "Antwort C (falsch)"
+          ],
+          "answer": 0,
+          "feedback": "Erklärung warum Antwort A korrekt ist.",
+          "competency": "Kompetenz dieser Aufgabe"
+        },
+        {
+          "id": "e0-z2",
+          "type": "cloze",
+          "prompt": "Lückenaufgabe: Fülle die fehlende Stelle aus.",
+          "text": "Das wichtigste Schlüsselwort heißt ___.",
+          "accepted": ["Schlüsselwort", "schluessel", "schlüssel"],
+          "feedback": "Richtig! Das Schlüsselwort ist der zentrale Begriff.",
+          "competency": "Begriffe kennen und anwenden"
+        },
+        {
+          "id": "e0-z3",
+          "type": "match",
+          "prompt": "Ordne die Begriffe den richtigen Erklärungen zu.",
+          "pairs": [
+            ["Begriff A", "Erklärung zu Begriff A"],
+            ["Begriff B", "Erklärung zu Begriff B"],
+            ["Begriff C", "Erklärung zu Begriff C"]
+          ],
+          "feedback": "Alle Zuordnungen korrekt!",
+          "competency": "Begriffe zuordnen"
+        }
+      ]
+    },
+    {
+      "id": "etappe-1",
+      "title": "Etappe 2 – Vertiefung",
+      "badge": "🎯 Vertiefungs-Abzeichen",
+      "goal": "Vertieftes Verständnis der Inhalte aus Etappe 1.",
+      "hint": "Tipp für Etappe 2: Nutze dein Wissen aus Etappe 1 als Grundlage.",
+      "unlockScore": 2,
+      "competency": "Vertiefungskompetenz",
+      "tasks": [
+        {
+          "id": "e1-z1",
+          "type": "sort",
+          "prompt": "Bringe diese Schritte in die richtige Reihenfolge.",
+          "items": ["Schritt 3", "Schritt 1", "Schritt 2", "Schritt 4"],
+          "answer": ["Schritt 1", "Schritt 2", "Schritt 3", "Schritt 4"],
+          "feedback": "Korrekte Reihenfolge! So läuft der Prozess ab.",
+          "competency": "Prozesse strukturieren"
+        },
+        {
+          "id": "e1-z2",
+          "type": "rewrite",
+          "prompt": "Formuliere diesen Text so um, dass er [Kriterium] erfüllt.",
+          "claim": "Originaltext, der umformuliert werden soll.",
+          "minLength": 25,
+          "mustContainAny": ["schlüsselwort1", "schlüsselwort2"],
+          "mustNotContain": ["verbotenes_wort"],
+          "fallbackChoices": [
+            "Erste Antwortoption zum Auswählen",
+            "Zweite Antwortoption zum Auswählen",
+            "Dritte Antwortoption zum Auswählen"
+          ],
+          "fallbackAnswer": 1,
+          "fallbackIntro": "Wähle die beste Version aus den Optionen unten.",
+          "maxAttempts": 2,
+          "feedback": "Gut! Du hast die wichtigsten Kriterien erfüllt.",
+          "competency": "Texte überarbeiten"
+        }
+      ]
+    },
+    {
+      "id": "etappe-2",
+      "title": "Etappe 3 – Transfer",
+      "badge": "🏆 Transfer-Abzeichen",
+      "goal": "Anwenden des Gelernten auf neue Situationen.",
+      "hint": "Transfer-Tipp: Überleg, ob das Gelernte hier direkt passt oder angepasst werden muss.",
+      "unlockScore": 2,
+      "competency": "Transfer und Anwendung",
+      "tasks": [
+        {
+          "id": "e2-z1",
+          "type": "promptChoice",
+          "prompt": "Welche Formulierung ist für [Ziel] am besten geeignet?",
+          "contextBlocks": [
+            {
+              "title": "Option A",
+              "text": "Beschreibung von Option A"
+            },
+            {
+              "title": "Option B",
+              "text": "Beschreibung von Option B"
+            }
+          ],
+          "options": [
+            "Option A, weil [Begründung]",
+            "Option B, weil [Begründung]",
+            "Beide Optionen sind gleichwertig."
+          ],
+          "answer": 0,
+          "feedback": "Richtig! Option A ist besser, weil [ausführliche Erklärung].",
+          "competency": "Optionen kritisch bewerten"
+        }
+      ]
+    }
+  ]
+}
